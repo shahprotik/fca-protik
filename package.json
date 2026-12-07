@@ -1,7 +1,7 @@
 {
   "name": "fca-protik",
   "version": "6.7.4",
-  "description": "Facebook Messenger API for Node.js by protik \u2014 Fast, Stable, No E2EE bloat",
+  "description": "Facebook Messenger API for Node.js by protik \u2014 Fast, Stable, ",
   "main": "index.js",
   "types": "index.d.ts",
   "exports": {
